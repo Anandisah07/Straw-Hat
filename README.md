@@ -180,3 +180,5 @@ POST /analyze
 
 ## Author
 Harjit Singh
+Anandi sah
+Abhinav 
